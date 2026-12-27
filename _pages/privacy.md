@@ -40,10 +40,10 @@ When something goes wrong, the app sends a report through Firebase Crashlytics, 
 
 The app uses Google Analytics for Firebase to count how it's used:
 
-- which screens are opened, and actions such as saving an azkar, playing the names of Allah or sharing prayer times
-- how the app is set up: its language, theme, calculation method and notification sounds
-- the country of the location you choose, never the city or the coordinates
-- how many results a search in the azkar finds, never the words you searched for
+- Which screens are opened, and actions such as saving an azkar, playing the names of Allah or sharing prayer times
+- How the app is set up: its language, theme, calculation method and notification sounds
+- The country of the location you choose, never the city or the coordinates
+- How many results a search in the azkar finds, never the words you searched for
 
 Google adds a random ID for that installation of the app, the phone's model, the system and app versions, when and for how long the app is used, and an approximate location worked out from the IP address. The app doesn't use your phone's advertising ID, and these statistics aren't used to show you personalized ads.
 
