@@ -60,4 +60,4 @@ This policy is effective as of 2020-12-05.
 
 ### **Contact Us**
 
-If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at [myprayers.official@gmail.com](mailto:myprayers.official@gmail.com).
+If you have any questions or suggestions about my Privacy Policy, do not hesitate to contact me at [contact@myprayers.io](mailto:contact@myprayers.io).
