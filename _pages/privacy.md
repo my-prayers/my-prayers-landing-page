@@ -16,7 +16,7 @@ In short:
 
 - There are no accounts and no ads, and I don't sell your information.
 - Your location, your settings and your saved azkar are stored on your phone.
-- The app sends crash reports and usage statistics through Google Firebase, so I can fix problems and see which features are used. They don't include your name, your exact location or anything you type.
+- If you agree, the app sends usage statistics, so I can see which features are used. It also sends crash reports, so I can fix problems, unless you turn them off. Both go through Google Firebase, and neither includes your name, your exact location or anything you type.
 
 ### **Your location**
 
@@ -36,9 +36,13 @@ The map in the Qibla screen is downloaded from [OpenFreeMap](https://openfreemap
 
 When something goes wrong, the app sends a report through Firebase Crashlytics, a Google service. It contains what failed and where in the code, the app version, details of the phone such as its model, system version and free memory, and a random ID for that installation of the app. Google keeps these reports for 90 days before it starts deleting them.
 
+You can turn crash reports off in the app's Settings, under Privacy.
+
 ### **Usage statistics**
 
-The app uses Google Analytics for Firebase to count how it's used:
+The app asks you when you first set it up whether you want to share usage statistics. Nothing is sent unless you agree, and the whole app works if you don't. You can change your answer at any time in the app's Settings, under Privacy.
+
+If you agree, the app uses Google Analytics for Firebase to count how it's used:
 
 - Which screens are opened, and actions such as saving an azkar, playing the names of Allah or sharing prayer times
 - How the app is set up: its language, theme, calculation method and notification sounds
@@ -59,6 +63,7 @@ When you share something from the app, it goes to the app or person you choose. 
 
 ### **Your choices**
 
+- You can turn usage statistics and crash reports on or off in the app's Settings, under Privacy.
 - You can turn location and notifications on or off in your phone's settings.
 - Deleting the app removes everything it stored on your phone, and stops crash reports and statistics.
 - Crash reports and statistics don't include your name or your contact details, so I usually can't tell which ones came from you. If you have a question about them, or want an email you sent me deleted, write to me.
