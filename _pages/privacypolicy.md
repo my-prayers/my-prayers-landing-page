@@ -24,6 +24,8 @@ For a better experience, while using our Service, I may require you to provide u
 
 I want to inform you that whenever you use my Service, in a case of an error in the app I collect data and information (through third party products) on your phone called Log Data. This Log Data may include information such as your device Internet Protocol (“IP”) address, device name, operating system version, the configuration of the app when utilizing my Service, the time and date of your use of the Service, and other statistics.
 
+I also use Google Analytics for Firebase to understand how the app is used, so I can improve it. It collects information such as how you use the app, your device model, an approximate location based on your IP address, and identifiers, which on Android can include the advertising ID. You can read [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
 ### **Cookies**
 
 Cookies are files with a small amount of data that are commonly used as anonymous unique identifiers. These are sent to your browser from the websites that you visit and are stored on your device's internal memory.
@@ -56,7 +58,7 @@ These Services do not address anyone under the age of 13. I do not knowingly col
 
 I may update our Privacy Policy from time to time. Thus, you are advised to review this page periodically for any changes. I will notify you of any changes by posting the new Privacy Policy on this page.
 
-This policy is effective as of 2020-12-05.
+This policy is effective as of 2026-12-31.
 
 ### **Contact Us**
 

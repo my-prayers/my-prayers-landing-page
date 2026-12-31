@@ -6,7 +6,7 @@ include_in_footer: false
 ---
 # My Prayers Privacy Policy
 
-**Last updated 27 December 2026**
+**Last updated 31 December 2026**
 
 My Prayers is a free app for Android and iOS, made by Kosrat D. Ahmed ("I" on this page). This policy explains what the app does with your information.
 
@@ -34,18 +34,11 @@ The map in the Qibla screen is downloaded from [OpenFreeMap](https://openfreemap
 
 ### **Crash reports**
 
-When something goes wrong, the app sends a report through Firebase Crashlytics, a Google service. It contains what failed and where in the code, the app version, details of the phone such as its model, system version and free memory, and a random ID for that installation of the app. Google keeps these reports for 90 days before it starts deleting them.
+When something goes wrong, the app sends a report through Firebase Crashlytics, a Google service. It contains what failed and where in the code, the app version, details of the phone such as its model, system version and free memory, what the app was doing at the time, and a random ID for that installation of the app. Google keeps these reports for 90 days before it starts deleting them.
 
 ### **Usage statistics**
 
-The app uses Google Analytics for Firebase to count how it's used:
-
-- Which screens are opened, and actions such as saving an azkar, playing the names of Allah or sharing prayer times
-- How the app is set up: its language, theme, calculation method and notification sounds
-- The country of the location you choose, never the city or the coordinates
-- How many results a search in the azkar finds, never the words you searched for
-
-Google adds a random ID for that installation of the app, the phone's model, the system and app versions, when and for how long the app is used, and an approximate location worked out from the IP address. The app doesn't use your phone's advertising ID, and these statistics aren't used to show you personalized ads.
+The app uses Google Analytics for Firebase to understand how it's used, so I can improve it. It collects information such as how you use and set up the app, the phone's model, the system and app versions, an approximate location such as your country or city, and a random ID for that installation of the app. The app doesn't use your phone's advertising ID, and these statistics aren't used to show you personalized ads.
 
 Google deletes the data linked to that random ID after 14 months at most. Totals that aren't linked to an ID can be kept for longer.
 
