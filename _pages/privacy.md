@@ -6,7 +6,7 @@ include_in_footer: false
 ---
 # My Prayers Privacy Policy
 
-**Last updated 31 December 2026**
+**Last updated 1 January 2027**
 
 My Prayers is a free app for Android and iOS, made by Kosrat D. Ahmed ("I" on this page). This policy explains what the app does with your information.
 
@@ -43,6 +43,10 @@ The app uses Google Analytics for Firebase to understand how it's used, so I can
 Google deletes the data linked to that random ID after 14 months at most. Totals that aren't linked to an ID can be kept for longer.
 
 You can read [how Google uses information from apps that use its services](https://policies.google.com/technologies/partner-sites).
+
+### **Push messages**
+
+The app can receive messages from me, such as news about the app, through Firebase Cloud Messaging, a Google service. It uses a random ID for that installation of the app. I can choose who gets a message by the app's language or country. You can turn notifications off in your phone's settings.
 
 ### **When you contact me or share something**
 
