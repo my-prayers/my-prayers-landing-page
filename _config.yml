@@ -120,6 +120,11 @@ exclude:
   - README.md
   - CNAME
 
+# Jekyll skips folders that start with a dot. This one lets iOS and Android open
+# the app from myprayers.io/app.
+include:
+  - .well-known
+
 collections:
   pages:
     output: true
