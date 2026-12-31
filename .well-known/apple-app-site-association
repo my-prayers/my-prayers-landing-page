@@ -1,0 +1,16 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": [
+          "4HFFW4423Q.io.myprayers.app",
+          "4HFFW4423Q.io.myprayers.app.dev"
+        ],
+        "components": [
+          { "/": "/app", "comment": "The link that Invite shares" },
+          { "/": "/app/*", "comment": "The same link with a slash, and later pages" }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kosratdahmad.myprayers",
+      "sha256_cert_fingerprints": [
+        "CB:77:5C:6C:BF:CC:28:71:06:08:E7:C9:98:AD:D0:EA:B0:1B:30:F5:5F:DA:F2:D0:4E:46:BF:10:1C:09:31:D9"
+      ]
+    }
+  },
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kosratdahmad.myprayers.dev",
+      "sha256_cert_fingerprints": [
+        "68:46:91:9B:6D:ED:43:32:C7:5F:3D:E2:C4:A1:3E:6F:1A:02:FB:59:CF:20:C9:6C:37:E5:80:82:37:BC:A2:71",
+        "CB:77:5C:6C:BF:CC:28:71:06:08:E7:C9:98:AD:D0:EA:B0:1B:30:F5:5F:DA:F2:D0:4E:46:BF:10:1C:09:31:D9"
+      ]
+    }
+  }
+]
