@@ -1,0 +1,33 @@
+---
+layout: link
+title: My Prayers
+include_in_header: false
+include_in_footer: false
+---
+<!-- GitHub Pages shows this page for every address the site doesn't have. Links
+     to one page of the app, such as /app/azkars/27, are among them: only the app
+     knows its pages, so a phone without it goes to the store from here. -->
+<div id="get-app" hidden>{% include get-app.html %}</div>
+<div id="dev-app" hidden>{% include dev-app.html %}</div>
+<div id="not-found">
+  <main>
+    <h1>Page not found</h1>
+    <p>This page doesn't exist, or it has moved.</p>
+    <a href="/">Go to myprayers.io</a>
+  </main>
+</div>
+{% include store-redirect.html %}
+<script>
+  function show(id) {
+    document.getElementById('not-found').hidden = true;
+    document.getElementById(id).hidden = false;
+  }
+
+  var section = window.location.pathname.split('/')[1];
+  if (section === 'app') {
+    show('get-app');
+    openStore();
+  } else if (section === 'dev') {
+    show('dev-app');
+  }
+</script>

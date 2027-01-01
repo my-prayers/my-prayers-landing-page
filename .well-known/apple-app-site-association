@@ -2,13 +2,19 @@
   "applinks": {
     "details": [
       {
-        "appIDs": [
-          "4HFFW4423Q.io.myprayers.app",
-          "4HFFW4423Q.io.myprayers.app.dev"
-        ],
+        "appIDs": ["4HFFW4423Q.io.myprayers.app"],
         "components": [
           { "/": "/app", "comment": "The link that Invite shares" },
-          { "/": "/app/*", "comment": "The same link with a slash, and later pages" }
+          { "/": "/app/*", "comment": "One page of the app" }
+        ]
+      },
+      {
+        "appIDs": ["4HFFW4423Q.io.myprayers.app.dev"],
+        "components": [
+          { "/": "/dev", "comment": "Only the dev app, for a phone with both" },
+          { "/": "/dev/*" },
+          { "/": "/app" },
+          { "/": "/app/*" }
         ]
       }
     ]

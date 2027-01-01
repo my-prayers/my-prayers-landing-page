@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>{{ page.title }}</title>
+  <meta name="description" content="Accurate prayer times, Qibla direction, Azkars and the 99 Names of Allah. Free on iPhone and Android.">
+  <link rel="icon" href="/assets/appicon.webp">
+
+  <!-- The preview card chat apps show for a shared link. -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="My Prayers">
+  <meta property="og:title" content="My Prayers">
+  <meta property="og:description" content="Accurate prayer times, Qibla direction, Azkars and the 99 Names of Allah. Free on iPhone and Android.">
+  <meta property="og:url" content="https://myprayers.io/app/">
+  <meta property="og:image" content="https://myprayers.io/assets/headerimage.png">
+  <meta name="twitter:card" content="summary_large_image">
+
+  {% if page.store_banner %}
+  <!-- Safari's banner offers Open or Get if the redirect to the store doesn't
+       run. -->
+  <meta name="apple-itunes-app" content="app-id=1390015257">
+  {% endif %}
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      color: #000;
+      background: #fff;
+      text-align: center;
+    }
+    main { padding: 24px; max-width: 420px; }
+    img.icon { width: 96px; height: 96px; border-radius: 22px; }
+    h1 { margin: 16px 0 8px; font-size: 28px; }
+    p { margin: 0 0 24px; color: #666; line-height: 1.5; }
+    .stores { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+    .stores img { height: 48px; }
+    a { color: #47A34B; }
+    [hidden] { display: none; }
+  </style>
+</head>
+<body>
+  {{ content }}
+</body>
+</html>
