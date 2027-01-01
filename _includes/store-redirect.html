@@ -1,0 +1,23 @@
+<script>
+  var APP_STORE_URL = 'https://apps.apple.com/app/id1390015257';
+  var PLAY_STORE_URL =
+    'https://play.google.com/store/apps/details?id=com.kosratdahmad.myprayers';
+
+  // The store for this device, or null on a computer. iPadOS Safari reports
+  // itself as a Mac, so touch support is what tells an iPad apart.
+  function storeUrlFor(userAgent, maxTouchPoints) {
+    if (/iPhone|iPad|iPod/.test(userAgent)) return APP_STORE_URL;
+    if (/Macintosh/.test(userAgent) && maxTouchPoints > 1) {
+      return APP_STORE_URL;
+    }
+    if (/Android/i.test(userAgent)) return PLAY_STORE_URL;
+    return null;
+  }
+
+  // Sends a phone to its store. replace() keeps this page out of the history,
+  // so Back doesn't return here and redirect again.
+  function openStore() {
+    var storeUrl = storeUrlFor(navigator.userAgent, navigator.maxTouchPoints);
+    if (storeUrl) window.location.replace(storeUrl);
+  }
+</script>
